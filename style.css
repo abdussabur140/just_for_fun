@@ -1,0 +1,124 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Card */
+.container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 320px;
+}
+
+/* Title */
+.people_count {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Counter */
+#count_it {
+  font-size: 4rem;
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Button container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* Buttons */
+button {
+  width: 70px;
+  height: 70px;
+  border: none;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Decrease button */
+#decrease {
+  background: #e74c3c;
+}
+
+/* Increase button */
+#increase {
+  background: #2ecc71;
+}
+
+/* Hover */
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Click */
+button:active {
+  transform: scale(0.95);
+}
+
+
+
+/* Status above the card */
+#marred_or_unmarred {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+/* Submit button container */
+.submit-btn {
+  display: flex;
+  justify-content: center;
+}
+
+/* Submit button */
+#submitBtn {
+  margin-top: 30px;
+  width: 210px;
+  height: 50px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#submitBtn:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+#submitBtn:active {
+  transform: scale(0.95);
+}

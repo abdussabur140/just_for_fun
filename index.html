@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Just For Fun</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="icons8-wedding-24.png">
+  </head>
+  <body>
+    <h2 id="marred_or_unmarred"></h2>
+
+    <div class="container">
+      <h1 class="people_count">Your Age</h1>
+      <h1 id="count_it">0</h1>
+
+      <div class="buttons">
+        <button id="decrease">−</button>
+        <button id="increase">+</button>
+      </div>
+
+      <div class="submit-btn">
+        <button id="submitBtn" onclick="statusUpdate()">Submit</button>
+      </div>
+    </div>
+
+    <audio
+      id="eligibleMusic"
+      src="u_n2rdb8hxnh-correct-293359.mp3"
+      preload="auto"
+      style="display: none"
+    ></audio>
+    <audio
+      id="notEligibleMusic"
+      src="vibehorn-sad-violin-music-478160.mp3"
+      preload="auto"
+      style="display: none"
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
